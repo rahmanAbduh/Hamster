@@ -1,0 +1,14 @@
+{
+  "index": "    Get Started",
+  "projectStructure": "Project Structure",
+  "frontend": "Install the Frontend",
+  "backend": "Install the Backend",
+  "modules": "Modules",
+  "coreComponents": "Core components",
+  "contact": {
+    "title": "Contact ↗",
+    "type": "page",
+    "href": "https://cluzstudio.com/#contact",
+    "newWindow": true
+  }
+}
